@@ -1,6 +1,9 @@
 <template>
   <v-app>
-    <v-app-bar title="Movmov" color="primary" dark>
+    <v-app-bar color="primary" dark>
+      <template #title>
+        <NuxtLink to="/" class="title-link">Movmov</NuxtLink>
+      </template>
       <template #append>
         <v-tooltip text="View Favorites">
           <template #activator="{ props }">
@@ -55,6 +58,17 @@ onMounted(() => {
 </script>
 
 <style scoped>
+.title-link {
+  color: inherit;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.25rem;
+}
+
+.title-link:hover {
+  opacity: 0.8;
+}
+
 .app-footer {
   border-top: 1px solid rgba(0, 0, 0, 0.08);
   font-size: 0.85rem;
